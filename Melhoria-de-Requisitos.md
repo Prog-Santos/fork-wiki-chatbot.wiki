@@ -1,0 +1,9 @@
+   - Limitações
+   - Classificação de Limitações
+   - Detalhamento
+   - Quadro de Funcionalidades
+   - Modelagem Inicial de Diálogos
+      - Locais
+      - SIGAA
+      - Blog
+   - Fontes
