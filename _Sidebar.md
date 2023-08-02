@@ -1,5 +1,5 @@
-* [Home](https://github.com/luan-github/polimata-chatbot/wiki)
-* [Requisitos](https://github.com/luan-github/polimata-chatbot/wiki/Requisitos)
+* [Home](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki)
+* [Requisitos](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Requisitos)
   - [Quadro de Funcionalidades](https://github.com/luan-github/polimata-chatbot/wiki/Requisitos#quadro-de-funcionalidades)
   - [Visão Geral do Sistema](https://github.com/luan-github/polimata-chatbot/wiki/Requisitos#vis%C3%A3o-geral-do-sistema)
   - [Requisitos Funcionais](https://github.com/luan-github/polimata-chatbot/wiki/Requisitos#requisitos-funcionais)
