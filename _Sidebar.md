@@ -11,5 +11,15 @@
 * [Testes e Avaliação](https://github.com/luan-github/polimata-chatbot/wiki#teste-e-avalia%C3%A7%C3%A3o)
   - [Testes Funcionais](https://github.com/luan-github/polimata-chatbot/wiki/Testes-Funcionais)
   - [Testes de Usuários](https://github.com/luan-github/polimata-chatbot/wiki/Testes-de-Usu%C3%A1rios)
+* [Melhoria de Requisitos]
+   - [Limitações]
+   - [Classificação de Limitações]
+   - [Detalhamento]
+   - [Quadro de Funcionalidades]
+   - [Modelagem Inicial de Diálogos]
+      - [Locais]
+      - [SIGAA]
+      - [Blog]
+   - [Fontes]
 * [Contribuição](https://github.com/luan-github/polimata-chatbot/wiki/Contribui%C3%A7%C3%A3o)
 * [Sugestões de fontes para estudo](https://github.com/luan-github/polimata-chatbot/wiki/Sugest%C3%B5es-de-Fontes-para-Estudo)
