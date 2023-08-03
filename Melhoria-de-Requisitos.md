@@ -7,7 +7,7 @@ O seguinte fluxo de processo será adotado para melhoria de requisitos do chatbo
 
 #### Limitações do bot
 * Baixo repertório para assuntos relacionados à instituição e de âmbito geral
-* Não têm integração com outros aplicativos de mensagens ou app próprio.
+* Não têm integração com outros aplicativos de mensagens.
 * Não reconhece mais de uma solicitação por mensagem. Exemplo: qual o número de contato da coordenação e do centro acadêmico?
 * Não realiza desambiguação de solicitação de lugares em frases que mencionam mais de um local. Exemplo: onde fica o posto da unifap? (Posto e unifap podem ser considerados locais diferentes).
 * Não envia notificações personalizadas sobre o curso ou universidade
@@ -18,13 +18,13 @@ O seguinte fluxo de processo será adotado para melhoria de requisitos do chatbo
 
 ##### Requisitos novos
 * Baixo repertório para assuntos relacionados à instituição e de âmbito geral.
-* Adição de diálogos para dúvidas sobre recursos do SIGAA
-  - Professores
-  - Acadêmicos
-* Adição de diálogos para dúvidas sobre o curso respondidas a partir do Blog
-* Responder dúvidas sobre critérios para perda de vaga
-* Responder dúvidas sobre Atividades Complementares
-* Integrar chatbot a LLM
+  - Adição de diálogos para dúvidas sobre recursos do SIGAA
+    - Professores
+    - Acadêmicos
+  - Adição de diálogos para dúvidas sobre o curso respondidas a partir do Blog
+  - Responder dúvidas sobre critérios para perda de vaga
+  - Responder dúvidas sobre Atividades Complementares
+  - Integrar chatbot a LLM
 * Não têm integração com outros aplicativos de mensagens.
   - Integrar chatbot ao whatsapp via configurações do próprio framework.
   - Integrar chatbot ao facebook messenger via configurações do próprio framework.
@@ -34,10 +34,10 @@ O seguinte fluxo de processo será adotado para melhoria de requisitos do chatbo
 
 ##### Requisitos pré-existentes
 * Não reconhece mais de uma solicitação por mensagem. Exemplo: qual o número de contato da coordenação e do centro acadêmico?
-* Não realiza desambiguação em frases que mencionam mais de um local.  Exemplo: onde fica o posto da unifap? (Posto e unifap podem ser considerados locais diferentes).
+* Não realiza desambiguação em frases que mencionam mais de um local.  Exemplo: onde fica o posto da UNIFAP? (Posto e UNIFAP podem ser considerados locais diferentes).
 * Não responde dúvidas sobre todos os locais da universidade.
 * Não envia notificações personalizadas sobre o curso ou a universidade.
-* O chatbot deve enviar notificações sobre as últimas notícias publicadas no blog do curso
+  - O chatbot deve enviar notificações sobre as últimas notícias publicadas no blog do curso
 * O chatbot tem apresentado demora ou lentidão na resposta para alguns usuários
   - Definir alertas automáticos para tempo de resposta
   - Definir alertas automáticos para renovação de licença
@@ -91,15 +91,15 @@ Como solicitar reabertura do diário para correção de nota?
 
 #### Fontes para Análise documental:
 Sigaa:
-http://manuais.sigs.ufrpe.br/doku.php?id=inicial
-https://docs.info.ufrn.br/doku.php?id=suporte:manuais:sigaa:turma_virtual:portal_do_docente:menu_turma_virtual:turma:principal
-https://sigaa.unifap.br/sigaa/public/home.jsf
+   - [Documentação UFRPE](http://manuais.sigs.ufrpe.br/doku.php?id=inicial)
+   - [Documentação UFRN](https://docs.info.ufrn.br/doku.php?id=suporte:manuais:sigaa:turma_virtual:portal_do_docente:menu_turma_virtual:turma:principal)
+   - [SIGAA](https://sigaa.unifap.br/sigaa/public/home.jsf)
 
 Blog: 
-https://www2.unifap.br/ccomputacao/
+   - https://www2.unifap.br/ccomputacao/
 
-ACC:
-http://www2.unifap.br/ccomputacao/files/2017/09/RegulamentoDeAtividadesComplementares.pdf
+Atividades Complementares:
+   - http://www2.unifap.br/ccomputacao/files/2017/09/RegulamentoDeAtividadesComplementares.pdf
 
 Demais documentos do blog:
-https://www2.unifap.br/ccomputacao/organizacao-do-curso/resolucoes-e-regimentos/
+   - https://www2.unifap.br/ccomputacao/organizacao-do-curso/resolucoes-e-regimentos/
