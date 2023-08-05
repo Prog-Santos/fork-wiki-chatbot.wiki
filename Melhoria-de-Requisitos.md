@@ -134,6 +134,11 @@ R: Os professores que compõem a Comissão responsável pela Coordenação das A
 
 ###### Critérios de perda de vaga
 
+Quais as regras para perda de vaga?
+
+R: A perda da vaga ocorre quando o aluno interrompe seus estudos por (04) semestres consecutivos ou (05) semestres intercalados. Em que o trancamento da matrícula, a não efetivação da matrícula semestral e o coeficiente de rendimento do período letivo igual a zero são considerados formas de interrompimento dos estudos. Você pode verificar no seu histórico quantos semestres você interrompeu, se for o seu caso.
+
+
 #### Fontes para Análise documental:
 Sigaa:
    - [SIGAA](https://sigaa.unifap.br/sigaa/public/home.jsf)
