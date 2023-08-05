@@ -68,15 +68,18 @@ R: SIGAA ou Sistema Integrado de Gestão de Atividades Acadêmicas é a platafor
 ###### Sigaa - Alunos
 Como eu baixo meu histórico?
 
-R: Passo a passo para baixar o histórico
+R: Para emitir o histórico, você deve acessar o portal do Sigaa e ir na aba de Ensino. Em seguida, clique na opção "Emitir Histórico".
 
 Quando começa o semestre?
 
-R: Passo a passo para encontrar essa informação no sigaa
+R: Para saber quando começa o semestre, faça login no SIGAA e na aba ensino clique na opção Calendário Acadêmico. Na página seguinte clique no ícone de lupa referente ao calendário do semestre atual. Você deverá encontrar a resposta no item Período Letivo, na seção “Dados do calendário acadêmico”.
+Você geralmente também pode encontrar o calendário acadêmico atualizado na página de horários, no blog do curso, no link abaixo. Talvez ele contenha a informação que você busca.
+https://www2.unifap.br/ccomputacao/horarios-de-aula/
+
 
 Quantas vezes posso faltar em Cálculo?
 
-R: Breve explicação da regra e caminho no sigaa para encontrar a resposta por disciplina
+R: A porcentagem máxima de faltas é de 25% das aulas ministradas. Para informações mais detalhadas da sua situação, no portal do Sigaa acesse a sua disciplina, clique no quadro de Alunos, em seguida, clique em Frequência. Você deverá encontrar as informações sobre a C.H cumprida. 
 
 ###### Sigaa - Professores
 Como enviar avisos?
