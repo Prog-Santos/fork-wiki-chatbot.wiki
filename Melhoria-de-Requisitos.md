@@ -41,7 +41,7 @@ O seguinte fluxo de processo será adotado para melhoria de requisitos do chatbo
 * O chatbot tem apresentado demora ou lentidão na resposta para alguns usuários
   - Definir alertas automáticos para tempo de resposta
   - Definir alertas automáticos para renovação de licença
-  - Definir alertas automáticos para disponibilidade
+* O sistema deve utilizar informações públicas ou que passaram por triagem ou curadoria de seus usuários. Caso estas informações estejam sob uma licença Creative Commons, deve-se informar o autor ou referência a fonte.
 
 #### Quadro de funcionalidades para melhoria de requisitos
 
