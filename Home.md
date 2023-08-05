@@ -16,6 +16,9 @@ Cenários de uso do chatbot que podem fornecer uma visão geral das funcionalida
 ### Testes e Avaliação
 Informações básicas sobre testes e avaliação do chatbot.
 
+### Melhoria de Requisitos
+Fluxo de processo adotado para melhoria de requisitos da versão 2.3.7 do chatbot
+
 ### Contribuição
 Como desenvolvedores e interessados podem contribuir para o projeto.
 
