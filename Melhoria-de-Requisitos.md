@@ -19,8 +19,8 @@ O seguinte fluxo de processo será adotado para melhoria de requisitos do chatbo
 ##### Requisitos novos
 * Baixo repertório para assuntos relacionados à instituição e de âmbito geral.
   - Adição de diálogos para dúvidas sobre recursos do SIGAA
-    - Professores
-    - Acadêmicos
+    - Portal do Docente
+    - Portal do Discente
   - Adição de diálogos para dúvidas sobre o curso respondidas a partir do Blog
   - Responder dúvidas sobre critérios para perda de vaga
   - Responder dúvidas sobre Atividades Complementares
