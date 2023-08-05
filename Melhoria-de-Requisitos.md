@@ -62,28 +62,73 @@ Legenda: ***Item essêncial | **Item importante | *Item desejável
 ##### Sigaa
 
 O que é o sigaa?
-SIGAA ou Sistema Integrado de Gestão de Atividades Acadêmicas é a plataforma utilizada pela universidade para gerenciamento de atividades administrativas e cursos de graduação, incluindo matrículas, histórico acadêmico, frequência, entre outros aspectos relacionados à vida acadêmica dos estudantes de graduação.
+
+R: SIGAA ou Sistema Integrado de Gestão de Atividades Acadêmicas é a plataforma utilizada pela universidade para gerenciamento de atividades administrativas e cursos de graduação, incluindo matrículas, histórico acadêmico, frequência, entre outros aspectos relacionados à vida acadêmica dos estudantes de graduação.
 
 ###### Sigaa - Alunos
 Como eu baixo meu histórico?
-Passo a passo para baixar o histórico
+
+R: Passo a passo para baixar o histórico
 
 Quando começa o semestre?
-Passo a passo para encontrar essa informação no sigaa
+
+R: Passo a passo para encontrar essa informação no sigaa
 
 Quantas vezes posso faltar em Cálculo?
-Breve explicação da regra e caminho no sigaa para encontrar a resposta por disciplina
+
+R: Breve explicação da regra e caminho no sigaa para encontrar a resposta por disciplina
 
 ###### Sigaa - Professores
 Como enviar avisos?
+
 Como fazer lançamento de nota?
+
 Como fazer o lançamento de frequência?
+
 Como identificar os alunos que estão acessando os materiais disponibilizados?
+
 Onde acessar as tarefas enviadas pelo aluno?
+
 Como consolidar o diário?
+
 Como solicitar reabertura do diário para correção de nota?
 
 ###### Atividades Complementares
+
+O que são atividades complementares?
+
+R: Atividades complementares são componente curricular obrigatório, como estudos e atividades independentes não compreendidas nas práticas pedagógicas previstas no desenvolvimento regular das disciplinas.
+
+Quais atividades são consideradas atividades complementares? ou O que posso usar como atividade complementar?
+
+R: São consideradas atividades complementares: Trabalhos de iniciação científica, Visitas técnicas, Desenvolvimento de protótipos, Monitorias, Participação em empresas juniores, Participação em eventos científicos, Seminários, Estágios não obrigatórios, Participação em projetos de ensino, pesquisa e extensão, Participação em Programas de Educação Tutorial (PET), Estudos dirigidos, Realização de disciplinas de cursos de Mestrado em Ciência da Computação ou áreas afins e outras atividades que necessariamente apresentem natureza, conteúdo ou afinidade com a ciência do curso, analisadas e autorizadas previamente pela coordenação do Curso.
+
+Quantas horas de carga horária vale cada tipo de atividade complementar? ou As atividades complementares têm a mesma carga horária?
+
+R: Qual atividade complementar tem maior carga horária?
+O quadro de carga horária por atividade complementar atualizado está disponível no Anexo A do Regulamento de Atividades Complementares: https://www2.unifap.br/ccomputacao/files/2017/09/RegulamentoDeAtividadesComplementares.pdf
+
+Como faço para creditar as atividades complementares?
+
+R: Em geral, os estudantes entregam a Ficha de Registro de AC preenchida na coordenação, bem como as fotocópias dos comprovantes de cada atividade informada, para que seja entregue aos professores responsáveis por avaliar e emitir parecer de concessão de créditos sobre elas.
+
+Qual o prazo para creditar as atividades complementares?
+
+R: Atividades Complementares devem ser desenvolvidas durante a trajetória acadêmica e devem ser protocoladas ao final de cada semestre ou período letivo, em data previamente estabelecida.
+
+Qual a carga horária de AC preciso cumprir?
+
+R: As Atividades Complementares estão descritas no currículo do curso de Bacharelado em
+Ciência da Computação com carga horária de 210 horas.
+
+Me envie o formulário de atividades complementares?
+
+R: O formulário de atividades complementares pode ser obtido na coordenação, mas também pode ser impresso a partir do Regulamenteo de Atividades Complementares:  https://www2.unifap.br/ccomputacao/files/2017/09/RegulamentoDeAtividadesComplementares.pdf
+
+Quem avalia as atividades complementares?
+
+R: Os professores que compõem a Comissão responsável pela Coordenação das Atividades Complementares estão relacionados na portaria disponível na página de Comissões de Apoio do blog do curso: https://www2.unifap.br/ccomputacao/organizacao-do-curso/comissoes-de-apoio/
+
 
 ###### Blog
 
@@ -91,15 +136,19 @@ Como solicitar reabertura do diário para correção de nota?
 
 #### Fontes para Análise documental:
 Sigaa:
-   - [Documentação UFRPE](http://manuais.sigs.ufrpe.br/doku.php?id=inicial)
-   - [Documentação UFRN](https://docs.info.ufrn.br/doku.php?id=suporte:manuais:sigaa:turma_virtual:portal_do_docente:menu_turma_virtual:turma:principal)
    - [SIGAA](https://sigaa.unifap.br/sigaa/public/home.jsf)
+   - [Documentação UFRN](https://docs.info.ufrn.br/doku.php?id=suporte:manuais:sigaa:turma_virtual:portal_do_docente:menu_turma_virtual:turma:principal), obtida via site do [NTI](https://www2.unifap.br/nti/)
+   - [Documentação UFRPE](http://manuais.sigs.ufrpe.br/doku.php?id=inicial)
 
 Blog: 
    - https://www2.unifap.br/ccomputacao/
 
 Atividades Complementares:
-   - http://www2.unifap.br/ccomputacao/files/2017/09/RegulamentoDeAtividadesComplementares.pdf
+   - [Regulamento de Atividades Complementares](http://www2.unifap.br/ccomputacao/files/2017/09/RegulamentoDeAtividadesComplementares.pdf)
 
 Demais documentos do blog:
-   - https://www2.unifap.br/ccomputacao/organizacao-do-curso/resolucoes-e-regimentos/
+   - [Resoluções e Regimentos](https://www2.unifap.br/ccomputacao/organizacao-do-curso/resolucoes-e-regimentos/)
+
+Locais:
+   - [Mapa Campus Marco Zero](https://www.google.com/maps/d/u/0/viewer?mid=1_cdJHvb0LGvPRJy0Yk-QWhzmSByExtEs&hl=en_US&ll=-0.0065511037164889575%2C-51.08400540461578&z=17)
+
