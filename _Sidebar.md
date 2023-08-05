@@ -12,7 +12,7 @@
   - [Testes Funcionais](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Testes-Funcionais)
   - [Testes de Usuários](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Testes-de-Usu%C3%A1rios)
 * [Melhoria de Requisitos](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Melhoria-de-Requisitos)
-   - [Limitações](https://github.c9om/Prog-Santos/fork-wiki-chatbot/wiki/Melhoria-de-Requisitos#limita%C3%A7%C3%B5es-do-bot)
+   - [Limitações](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Melhoria-de-Requisitos#limita%C3%A7%C3%B5es-do-bot)
    - [Classificação de Limitações](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Melhoria-de-Requisitos#classifica%C3%A7%C3%A3o-e-decomposi%C3%A7%C3%A3o-de-limita%C3%A7%C3%B5es)
    - [Quadro de Funcionalidades](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Melhoria-de-Requisitos#quadro-de-funcionalidades-para-melhoria-de-requisitos)
    - [Modelagem Inicial de Diálogos](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Melhoria-de-Requisitos#modelagem-inicial-de-di%C3%A1logos)
