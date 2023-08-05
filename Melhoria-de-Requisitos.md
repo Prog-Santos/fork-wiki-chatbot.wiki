@@ -151,6 +151,9 @@ Blog:
 Atividades Complementares:
    - [Regulamento de Atividades Complementares](http://www2.unifap.br/ccomputacao/files/2017/09/RegulamentoDeAtividadesComplementares.pdf)
 
+Normas de Avaliação:
+   - [Resolução nº 026/2011-CONSU](https://www2.unifap.br/enfermagem/files/2020/02/Resolu%C3%A7%C3%A3o-n%C2%BA-26-11-Sistem%C3%A1tica-de-avalia%C3%A7%C3%A3o.pdf)
+
 Demais documentos do blog:
    - [Resoluções e Regimentos](https://www2.unifap.br/ccomputacao/organizacao-do-curso/resolucoes-e-regimentos/)
 
