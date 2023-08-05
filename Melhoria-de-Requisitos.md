@@ -47,13 +47,13 @@ O seguinte fluxo de processo será adotado para melhoria de requisitos do chatbo
 
 Administração | Professores | Acadêmicos | Desenvolvedor
 -- | -- | -- | --
-Responder dúvidas cujas respostas sejam encontradas no blog do curso | Responder dúvidas sobre uso do SIGAA para professores | Responder dúvidas sobre uso do SIGAA para acadêmicos | Definir alertas automáticos para tempo de resposta
-Responder dúvidas sobre critérios de perda de vaga |   | Ampliar informações sobre locais dentro da universidade | Definir alertas automáticos para renovação de licença
-Responder dúvidas sobre Atividades Complementares |   | Enviar notificações sobre as últimas notícias publicadas no blog do curso | Definir alertas automáticos para disponibilidade
-Responder dúvidas relacionadas a normas de avaliação |   |   | Definir configurações de desambiguação de locais
-  |   |   | Integrar chatbot ao messenger via configurações do próprio framework
-  |   |   | Integrar chatbot ao whatsapp via configurações do próprio framework
-  |   |   | implementar aplicativo próprio que permita aos usuários interagir com o sistema de forma nativa em sistemas operacionais móveis (iOS e Android).
+**Responder diretamente dúvidas sobre o curso a partir de dados encontrados no blog ou enviar os links das páginas específicas do blog que respondam às demandas dos usuários. | **Responder dúvidas sobre uso do SIGAA para professores | **Responder dúvidas sobre uso do SIGAA para acadêmicos | ***Definir alertas automáticos caso o tempo de resposta ultrapasse 6 segundos.
+***Responder dúvidas sobre critérios de perda de vaga |   | ***Ampliar informações sobre locais dentro da universidade | ***Definir alertas automáticos para renovação de licença, com 15 dias de antecedência.
+***Responder dúvidas sobre Atividades Complementares |   | **Enviar notificações sobre as últimas notícias publicadas no blog do curso | ***Definir configurações de desambiguação de locais
+**Responder dúvidas relacionadas a normas de avaliação |   |   | **Integrar chatbot ao messenger via configurações do próprio framework
+  |   |   | *Integrar chatbot ao whatsapp via configurações do próprio framework
+  |   |   | *Implementar aplicativo próprio que permita aos usuários interagir com o sistema de forma nativa em sistemas operacionais móveis (iOS e Android).
+  |   |   | *Integrar chatbot a LLM
 
 Legenda: ***Item essêncial | **Item importante | *Item desejável
 
