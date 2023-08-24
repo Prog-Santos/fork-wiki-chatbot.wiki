@@ -19,5 +19,6 @@
    - [Artefatos Adicionais](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Melhoria-de-Requisitos#artefatos-adicionais)
    - [Fontes](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Melhoria-de-Requisitos#fontes-para-an%C3%A1lise-documental)
 * [Plano de Gerenciamento de Requisitos](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Planejamento-de-Gerenciamento-de-Requisitos)
+* [Validação de Requisitos](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Valida%C3%A7%C3%A3o-de-Requisitos)
 * [Contribuição](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Contribui%C3%A7%C3%A3o)
 * [Sugestões de fontes para estudo](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Sugest%C3%B5es-de-Fontes-para-Estudo)
