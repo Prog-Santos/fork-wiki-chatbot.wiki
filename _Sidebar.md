@@ -18,6 +18,6 @@
    - [Modelagem Inicial de Diálogos](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Melhoria-de-Requisitos#modelagem-inicial-de-di%C3%A1logos)
    - [Artefatos Adicionais](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Melhoria-de-Requisitos#artefatos-adicionais)
    - [Fontes](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Melhoria-de-Requisitos#fontes-para-an%C3%A1lise-documental)
-* [Planejamento de Gerenciamento de Requisitos](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Planejamento-de-Gerenciamento-de-Requisitos)
+* [Plano de Gerenciamento de Requisitos](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Planejamento-de-Gerenciamento-de-Requisitos)
 * [Contribuição](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Contribui%C3%A7%C3%A3o)
 * [Sugestões de fontes para estudo](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Sugest%C3%B5es-de-Fontes-para-Estudo)
