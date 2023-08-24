@@ -1,7 +1,7 @@
 #### Potenciais causas de mudanças de requisitos:
-Mudanças em regulamentações do curso e da universidade que fundamentam as respostas fornecidas pelo chatbot. Exemplo: mudanças nos processos para entrega da documentação para crédito da disciplina de estágio.
-Mudanças nas tecnologias utilizadas. Exemplo: Adição, remoção ou alteração de recursos computacionais contratados (como instâncias, CPU, memória, plataforma de hospedagem), ou aplicações (como de banco de dados, sistema de orquestração e containers, sistema conteinerização, sistema de análise de dados).
-Propostas de funcionalidades realizadas por contribuidores
+* Mudanças em regulamentações do curso e da universidade que fundamentam as respostas fornecidas pelo chatbot. Exemplo: mudanças nos processos para entrega da documentação para crédito da disciplina de estágio.
+* Mudanças nas tecnologias utilizadas. Exemplo: Adição, remoção ou alteração de recursos computacionais contratados (como instâncias, CPU, memória, plataforma de hospedagem), ou aplicações (como de banco de dados, sistema de orquestração e containers, sistema conteinerização, sistema de análise de dados).
+* Propostas de funcionalidades realizadas por contribuidores
 
 #### Identificação de Requisitos e Política de Rastreabilidade:
 Os requisitos que compõem os quadros de funcionalidades nas seções de Requisitos e Melhoria de Requisitos devem conter referências anotadas com a siglas “RF” ou  “RNF”, acompanhadas da adequada numeração, que apontem para suas identificações e descrições nas listas de requisitos funcionais e não funcionais na seção “Requisitos” para permitir sua rastreabilidade e acompanhamento de  mudanças.
