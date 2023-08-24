@@ -19,6 +19,9 @@ Informações básicas sobre testes e avaliação do chatbot.
 ### Melhoria de Requisitos
 Fluxo de processo adotado para melhoria de requisitos da versão 2.3.7 do chatbot
 
+### Plano de Gerenciamento de Requisitos
+Medidas adotadas para gestão da evolução e acompanhamento de mudanças de requisitos.
+
 ### Contribuição
 Como desenvolvedores e interessados podem contribuir para o projeto.
 
