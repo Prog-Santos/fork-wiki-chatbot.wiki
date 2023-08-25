@@ -4,7 +4,7 @@
   - [Visão Geral do Sistema](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Requisitos#vis%C3%A3o-geral-do-sistema)
   - [Requisitos Funcionais](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Requisitos#requisitos-funcionais)
   - [Requisitos Não Funcionais](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Requisitos#requisitos-n%C3%A3o-funcionais)
-* [Histórias de Usuários](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki#hist%C3%B3rias-de-usu%C3%A1rio)
+* [Histórias de Usuários](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Hist%C3%B3rias-de-usu%C3%A1rio)
   - [Modelo Tradicional](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Hist%C3%B3rias-de-usu%C3%A1rio)
   - [Modelo Ágil](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Modelo-%C3%81gil)
 * [Cenários](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Cen%C3%A1rios)
