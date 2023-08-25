@@ -5,14 +5,14 @@ Parte dos requisitos propostos para o sistema foram obtidos a partir de funciona
 
 Administração | Professores | Acadêmicos | Desenvolvedor
 -- | -- | -- | --
-\*Responder dúvidas cujas respostas sejam encontradas no Regimento Geral | \*Responder dúvidas quanto a ementa e bibliografia das disciplinas | \*\*Responder dúvidas sobre o centro acadêmico | \*\*\*Apresentar o projeto e responder dúvidas relacionadas ao mesmo
-\*\*Responder dúvidas cujas respostas sejam encontradas no blog do curso | \*Orientar o aluno sobre como buscar informações relacionadas ao andamento da disciplina no SIGAA ou Blog (horários, datas de avaliação) | \*\*Responder dúvidas sobre a Atlética | \*Reconhecimento de fala
-\*\*\*Responder dúvidas relacionadas ao regulamento para realização de TCC | \*Responder dúvidas quanto a formatação de artigos e trabalhos acadêmicos | \*Responder dúvidas relacionadas a normas de avaliação | \*\*\*Registrar interações com usuários
-\*\*\*Responder dúvidas relacionadas ao regulamento para Atividades de Estágio | \*Auxiliar os alunos em estratégias de aprendizagem que podem ter sido usadas pelos veteranos | \*\*Apresentar ou encaminhar os acadêmicos aos departamentos, setores e serviços da universidade | \*Gamificar anotações de aula para revisão dos assuntos
-\*Responder dúvidas sobre o uso do SIGAA |   | \*\*Auxiliar na localização de blocos de cursos, laboratórios, setores e serviços | \*Gamificar rotas e percursos dentro da universidade
-\*Responder dúvidas sobre a coordenação |   | \*Explicar quais linhas de ônibus chegam à universidade | \*Cadastrar perguntas para acesso por QRcode
-  |   | \*Explicar como funcionam as eleições para reitoria e atribuição de cargos como os de reitor ou pró-reitor |  
-  |   | \*\*Orientar os acadêmicos quanto a oportunidades de estágio e emprego |  
+\*RF1 - Responder dúvidas cujas respostas sejam encontradas no Regimento Geral | \*RF6 - Responder dúvidas quanto a ementa e bibliografia das disciplinas | \*\*RF10 - Responder dúvidas sobre o centro acadêmico | \*\*\*RF18 - Apresentar o projeto e responder dúvidas relacionadas ao mesmo
+\*\*RF2 - Responder dúvidas cujas respostas sejam encontradas no blog do curso | \*RF7 - Orientar o aluno sobre como buscar informações relacionadas ao andamento da disciplina no SIGAA ou Blog (horários, datas de avaliação) | \*\*RF11 - Responder dúvidas sobre a Atlética | \*RF19 - Reconhecimento de fala
+\*\*\*RF3 - Responder dúvidas relacionadas ao regulamento para realização de TCC | \*RF8 - Responder dúvidas quanto a formatação de artigos e trabalhos acadêmicos | \*RF12 - Responder dúvidas relacionadas a normas de avaliação | \*\*\*RF20 - Registrar interações com usuários
+\*\*\*RF4 - Responder dúvidas relacionadas ao regulamento para Atividades de Estágio | \*RF9 - Auxiliar os alunos em estratégias de aprendizagem que podem ter sido usadas pelos veteranos | \*\*RF13 - Apresentar ou encaminhar os acadêmicos aos departamentos, setores e serviços da universidade | \*RF21 - Gamificar anotações de aula para revisão dos assuntos
+\*RF5 - Responder dúvidas sobre o uso do SIGAA |   | \*\*RF14 - Auxiliar na localização de blocos de cursos, laboratórios, setores e serviços | \*RF22 - Gamificar rotas e percursos dentro da universidade
+\*RF24 - Responder dúvidas sobre a coordenação |   | \*RF15 - Explicar quais linhas de ônibus chegam à universidade | \*RF23 - Cadastrar perguntas para acesso por QRcode
+  |   | \*RF16 - Explicar como funcionam as eleições para reitoria e atribuição de cargos como os de reitor ou pró-reitor |  
+  |   | \*\*RF17 - Orientar os acadêmicos quanto a oportunidades de estágio e emprego |  
 
 Legenda: \*\*\*Item essêncial | \*\*Item importante | \*Item desejável
 
