@@ -47,13 +47,13 @@ O seguinte fluxo de processo será adotado para melhoria de requisitos do chatbo
 
 Administração | Professores | Acadêmicos | Desenvolvedor
 -- | -- | -- | --
-**Responder diretamente dúvidas sobre o curso a partir de dados encontrados no blog ou enviar os links das páginas específicas do blog que respondam às demandas dos usuários. | **Responder dúvidas sobre uso do SIGAA para professores | **Responder dúvidas sobre uso do SIGAA para acadêmicos | ***Definir alertas automáticos caso o tempo de resposta ultrapasse 6 segundos.
-***Responder dúvidas sobre critérios de perda de vaga |   | ***Ampliar informações sobre locais dentro da universidade | ***Definir alertas automáticos para renovação de licença, com 15 dias de antecedência.
-***Responder dúvidas sobre Atividades Complementares |   | **Enviar notificações sobre as últimas notícias publicadas no blog do curso | ***Definir configurações de desambiguação de locais
-**Responder dúvidas relacionadas a normas de avaliação |   |   | **Integrar chatbot ao messenger via configurações do próprio framework
-  |   |   | *Integrar chatbot ao whatsapp via configurações do próprio framework
-  |   |   | *Implementar aplicativo próprio que permita aos usuários interagir com o sistema de forma nativa em sistemas operacionais móveis (iOS e Android).
-  |   |   | *Integrar chatbot a LLM
+**ER1 (RF2) - Responder diretamente dúvidas sobre o curso a partir de dados encontrados no blog ou enviar os links das páginas específicas do blog que respondam às demandas dos usuários. | **ER2 (RF5) - Responder dúvidas sobre uso do SIGAA para professores | **ER3 (RF5) - Responder dúvidas sobre uso do SIGAA para acadêmicos | ***RF25 - Definir alertas automáticos caso o tempo de resposta ultrapasse 6 segundos.
+***RF26 - Responder dúvidas sobre critérios de perda de vaga |   | ***ER4 (RF14) - Ampliar informações sobre locais dentro da universidade | ***RF27 - Definir alertas automáticos para renovação de licença, com 15 dias de antecedência.
+***RF28 - Responder dúvidas sobre Atividades Complementares |   | **RF29 - Enviar notificações sobre as últimas notícias publicadas no blog do curso | ***ER5 (RF14) - Definir configurações de desambiguação de locais
+**RF12 - Responder dúvidas relacionadas a normas de avaliação |   |   | **RF29 - Integrar chatbot ao messenger via configurações do próprio framework
+  |   |   | *RF30 - Integrar chatbot ao whatsapp via configurações do próprio framework
+  |   |   | *RF31 - Implementar aplicativo próprio que permita aos usuários interagir com o sistema de forma nativa em sistemas operacionais móveis (iOS e Android).
+  |   |   | *RF32 - Integrar chatbot a LLM
 
 Legenda: ***Item essêncial | **Item importante | *Item desejável
 
