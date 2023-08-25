@@ -8,7 +8,7 @@
   - [Modelo Tradicional](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Hist%C3%B3rias-de-usu%C3%A1rio)
   - [Modelo Ágil](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Modelo-%C3%81gil)
 * [Cenários](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Cen%C3%A1rios)
-* [Testes e Avaliação](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki#testes-e-avalia%C3%A7%C3%A3o)
+* [Testes e Avaliação](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Testes-de-Usu%C3%A1rios)
   - [Testes Funcionais](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Testes-Funcionais)
   - [Testes de Usuários](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Testes-de-Usu%C3%A1rios)
 * [Melhoria de Requisitos](https://github.com/Prog-Santos/fork-wiki-chatbot/wiki/Melhoria-de-Requisitos)
